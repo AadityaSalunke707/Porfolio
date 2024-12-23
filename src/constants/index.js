@@ -24,7 +24,8 @@ import {
     summiz,
     tailwindcss,
     threads,
-    typescript
+    typescript,
+    hoobank
 } from "../assets/icons";
 
 export const skills = [
@@ -184,5 +185,11 @@ export const projects = [
         name: 'Bevarages Ecommerce Frontend',
         description: '• The application is built with PHP, Java Script providing a responsive and user-friendly interface for managing passwords securely. • Blog Section with optimization and SEO (search engine optimization).• Used Canva Design for Posters.',
         link: 'https://github.com/AadityaSalunke707/beverages_Ecommerce',
+    },{
+        iconUrl: hoobank,
+        theme: 'btn-back-red',
+        name: 'HooBank',
+        description: 'Built a modern web application for a bank using React.js and Tailwind CSS. The application is responsive and user-friendly, providing a seamless experience for customers to manage their accounts.',
+        link: 'https://hoo-bank-nu-five.vercel.app/'
     }
 ];
