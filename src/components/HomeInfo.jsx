@@ -10,7 +10,7 @@ const HomeInfo = ({ currentStage }) => {
         <span className='font-semibold mx-2 text-white'>Aaditya</span>
         👋
         <br />
-        A Software Engineer from India 🇮🇳
+        M.Sc. AI in Society student and Full-Stack & AI Software Developer in Munich 🇩🇪
       </h1>
     );
 

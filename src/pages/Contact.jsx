@@ -5,6 +5,7 @@ import { Suspense, useRef, useState } from "react";
 import { Fox } from "../models";
 import useAlert from "../hooks/useAlert";
 import { Alert, Loader } from "../components";
+import { profile } from "../constants";
 
 const Contact = () => {
   const formRef = useRef();
@@ -33,7 +34,7 @@ const Contact = () => {
           from_name: form.name,
           to_name: "Aaditya Salunke",
           from_email: form.email,
-          to_email: "adityasalunke707@gmail.com",
+          to_email: profile.email,
           message: form.message,
         },
         import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
@@ -77,6 +78,16 @@ const Contact = () => {
 
       <div className='flex-1 min-w-[50%] flex flex-col'>
         <h1 className='head-text'>Get in Touch</h1>
+        <div className='mt-6 grid gap-3 text-slate-600'>
+          <a className='hover:text-blue-600' href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a className='hover:text-blue-600' href={`tel:${profile.phone.replace(/\s/g, "")}`}>{profile.phone}</a>
+          <p>📍 {profile.location}</p>
+          <p className='text-sm'>{profile.workAuthorization}</p>
+          <div className='flex gap-5'>
+            <a className='font-semibold text-blue-600' href={profile.linkedin} target='_blank' rel='noreferrer'>LinkedIn</a>
+            <a className='font-semibold text-blue-600' href={profile.github} target='_blank' rel='noreferrer'>GitHub</a>
+          </div>
+        </div>
 
         <form
           ref={formRef}

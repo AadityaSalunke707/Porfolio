@@ -15,10 +15,9 @@ const Projects = () => {
       </h1>
 
       <p className='text-slate-500 mt-2 leading-relaxed'>
-        I've created projects throughout the years, but these are
-        the ones I hold closest to my heart. Many of them are Java based Programmes, so if
-        you come across something that piques your interest, feel free to
-        explore the codebase .
+        Featured full-stack, AI and backend projects built with Python,
+        FastAPI, Java, Spring Boot, React and Azure OpenAI. Explore the
+        source code to see my approach to practical problem-solving.
       </p>
 
       <div className='flex flex-wrap my-20 gap-16'>
@@ -40,6 +39,9 @@ const Projects = () => {
                 {project.name}
               </h4>
               <p className='mt-2 text-slate-500'>{project.description}</p>
+              {project.tech && (
+                <p className='mt-3 text-sm font-medium text-blue-600'>{project.tech}</p>
+              )}
               <div className='mt-5 flex items-center gap-2 font-poppins'>
                 <Link
                   to={project.link}
